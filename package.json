@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",
-    "next": "16.1.1",
-    "react": "19.2.3",
-    "react-dom": "19.2.3",
+    "next": "16.1.7",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "shiki": "^3.20.0"
   },
   "devDependencies": {
@@ -21,7 +21,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.1.1",
+    "eslint-config-next": "16.1.7",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
